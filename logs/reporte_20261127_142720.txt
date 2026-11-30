@@ -1,0 +1,135 @@
+SESION 20261127_142720
+Frames analizados: 250 | con marco: 227 ( 90.8%) | con marco Y piezas: 227 ( 90.8%)
+Tiempo por frame (captura + analisis + pantalla): mediana 342 ms (2.9 fps), 90% de los frames por debajo de 607 ms, max 737 ms
+Altura de camara: media 523 mm, min 20, max 601
+
+Presencias de piezas (casilla ocupada >= 10 frames): 65
+  h5 (desde t=1.6 s, 35.3 s): identidad p | identificada en 0.00 s | 96 detecciones | votos {'p': 96}
+  h2 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  h8 (desde t=1.6 s, 50.5 s): identidad r | identificada en 0.00 s | 132 detecciones | votos {'r': 132}
+  h1 (desde t=1.6 s, 50.5 s): identidad R | identificada en 0.00 s | 132 detecciones | votos {'R': 132}
+  g7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  g2 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  g8 (desde t=1.6 s, 50.5 s): identidad n | identificada en 0.00 s | 132 detecciones | votos {'n': 132}
+  f8 (desde t=1.6 s, 50.5 s): identidad b | identificada en 0.00 s | 132 detecciones | votos {'b': 132}
+  f2 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  f1 (desde t=1.6 s, 50.5 s): identidad B | identificada en 0.00 s | 132 detecciones | votos {'B': 132}
+  f7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  e1 (desde t=1.6 s, 50.5 s): identidad K | identificada en 0.00 s | 132 detecciones | votos {'K': 132}
+  e7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  e8 (desde t=1.6 s, 50.5 s): identidad k | identificada en 0.00 s | 132 detecciones | votos {'k': 132}
+  d1 (desde t=1.6 s, 50.5 s): identidad Q | identificada en 0.00 s | 132 detecciones | votos {'Q': 132}
+  d4 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  d7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  d8 (desde t=1.6 s, 50.5 s): identidad q | identificada en 0.00 s | 132 detecciones | votos {'q': 132}
+  c7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  c8 (desde t=1.6 s, 50.5 s): identidad b | identificada en 0.00 s | 132 detecciones | votos {'b': 132}
+  c3 (desde t=1.6 s, 50.5 s): identidad N | identificada en 0.00 s | 132 detecciones | votos {'N': 132}
+  c2 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  c1 (desde t=1.6 s, 50.5 s): identidad B | identificada en 0.00 s | 132 detecciones | votos {'B': 132}
+  b7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  b8 (desde t=1.6 s, 50.5 s): identidad n | identificada en 0.00 s | 132 detecciones | votos {'n': 132}
+  b2 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  a1 (desde t=1.6 s, 50.5 s): identidad R | identificada en 0.00 s | 132 detecciones | votos {'R': 132}
+  a7 (desde t=1.6 s, 50.5 s): identidad p | identificada en 0.00 s | 132 detecciones | votos {'p': 132}
+  a2 (desde t=1.6 s, 50.5 s): identidad P | identificada en 0.00 s | 132 detecciones | votos {'P': 132}
+  a8 (desde t=1.6 s, 50.5 s): identidad r | identificada en 0.00 s | 132 detecciones | votos {'r': 132}
+  h6 (desde t=39.3 s, 12.8 s): identidad p | identificada en 0.00 s | 36 detecciones | votos {'p': 36}
+  d5 (desde t=56.5 s, 6.5 s): identidad k | identificada en 0.00 s | 33 detecciones | votos {'k': 33}
+  c6 (desde t=56.5 s, 6.5 s): identidad b | identificada en 0.00 s | 11 detecciones | votos {'b': 11}
+  g1 (desde t=1.6 s, 97.4 s): identidad N | identificada en 0.00 s | 227 detecciones | votos {'N': 216, 'K': 11}
+  e4 (desde t=1.6 s, 97.4 s): identidad P | identificada en 0.00 s | 227 detecciones | votos {'P': 216, 'b': 11}
+  h2 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 84}
+  h8 (desde t=63.6 s, 35.5 s): identidad r | identificada en 0.00 s | 84 detecciones | votos {'r': 84}
+  h6 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  h1 (desde t=63.6 s, 35.5 s): identidad R | identificada en 0.00 s | 84 detecciones | votos {'R': 84}
+  g6 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  g2 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 84}
+  g8 (desde t=63.6 s, 35.5 s): identidad n | identificada en 0.00 s | 84 detecciones | votos {'n': 84}
+  f8 (desde t=63.6 s, 35.5 s): identidad b | identificada en 0.00 s | 84 detecciones | votos {'b': 84}
+  f6 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  f2 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 84}
+  f1 (desde t=63.6 s, 35.5 s): identidad B | identificada en 0.00 s | 84 detecciones | votos {'B': 84}
+  e1 (desde t=63.6 s, 35.5 s): identidad K | identificada en 0.00 s | 84 detecciones | votos {'K': 84}
+  e7 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  e8 (desde t=63.6 s, 35.5 s): identidad k | identificada en 0.00 s | 84 detecciones | votos {'k': 84}
+  d1 (desde t=63.6 s, 35.5 s): identidad Q | identificada en 0.00 s | 84 detecciones | votos {'Q': 84}
+  d4 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 83, 'K': 1}
+  d6 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  d8 (desde t=63.6 s, 35.5 s): identidad q | identificada en 0.00 s | 84 detecciones | votos {'q': 84}
+  c7 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  c3 (desde t=63.6 s, 35.5 s): identidad N | identificada en 0.00 s | 84 detecciones | votos {'N': 84}
+  c2 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 84}
+  c1 (desde t=63.6 s, 35.5 s): identidad B | identificada en 0.00 s | 84 detecciones | votos {'B': 84}
+  b8 (desde t=63.6 s, 35.5 s): identidad b | identificada en 0.00 s | 84 detecciones | votos {'b': 84}
+  b6 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  b2 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 84}
+  b7 (desde t=63.6 s, 35.5 s): identidad n | identificada en 0.00 s | 84 detecciones | votos {'n': 84}
+  a1 (desde t=63.6 s, 35.5 s): identidad R | identificada en 0.00 s | 84 detecciones | votos {'R': 84}
+  a7 (desde t=63.6 s, 35.5 s): identidad p | identificada en 0.00 s | 84 detecciones | votos {'p': 84}
+  a2 (desde t=63.6 s, 35.5 s): identidad P | identificada en 0.00 s | 84 detecciones | votos {'P': 84}
+  a8 (desde t=63.6 s, 35.5 s): identidad r | identificada en 0.00 s | 84 detecciones | votos {'r': 84}
+Tiempo hasta identificar: mediana 0.00 s, max 0.00 s | sin identificar nunca: 0 de 65
+
+ERRORES POR PIEZA (identidad por votacion)
+  pieza   detecc  desconoc   confund  acierto  confundida con
+  P         1739      0.0%      0.7%    99.3%  {'b': 11, 'K': 1}
+  p         1728      0.0%      0.0%   100.0%  {}
+  b          443      0.0%      0.0%   100.0%  {}
+  N          443      0.0%      2.5%    97.5%  {'K': 11}
+  r          432      0.0%      0.0%   100.0%  {}
+  R          432      0.0%      0.0%   100.0%  {}
+  n          432      0.0%      0.0%   100.0%  {}
+  B          432      0.0%      0.0%   100.0%  {}
+  k          249      0.0%      0.0%   100.0%  {}
+  K          216      0.0%      0.0%   100.0%  {}
+  Q          216      0.0%      0.0%   100.0%  {}
+  q          216      0.0%      0.0%   100.0%  {}
+
+MATRIZ DE CONFUSION (fila = identidad, columna = lo detectado)
+              B      K      N      P      Q      R      b      k      n      p      q      r
+  B         432      0      0      0      0      0      0      0      0      0      0      0
+  K           0    216      0      0      0      0      0      0      0      0      0      0
+  N           0     11    432      0      0      0      0      0      0      0      0      0
+  P           0      1      0   1727      0      0     11      0      0      0      0      0
+  Q           0      0      0      0    216      0      0      0      0      0      0      0
+  R           0      0      0      0      0    432      0      0      0      0      0      0
+  b           0      0      0      0      0      0    443      0      0      0      0      0
+  k           0      0      0      0      0      0      0    249      0      0      0      0
+  n           0      0      0      0      0      0      0      0    432      0      0      0
+  p           0      0      0      0      0      0      0      0      0   1728      0      0
+  q           0      0      0      0      0      0      0      0      0      0    216      0
+  r           0      0      0      0      0      0      0      0      0      0      0    432
+
+DESCONOCIDAS SEGUN DISTANCIA AL NADIR (sin identidad '?')
+    0-40   mm:    429 detecc | error   0.2%
+   40-80   mm:    961 detecc | error   0.9%
+   80-120  mm:   2729 detecc | error   0.0%
+  120-160  mm:   1964 detecc | error   0.5%
+  160-200  mm:    884 detecc | error   0.0%
+  200-1000 mm:      5 detecc | error  20.0%
+
+MAPA DE ERROR POR CASILLA (% de detecciones distintas de la identidad; . = sin datos)
+        c0   c1   c2   c3   c4   c5   c6   c7   
+  f0     0    5    0    0    0    0    .    0 
+  f1     0    0    0    .    .    0    0    0 
+  f2     .    .    .    .    .    0    .    . 
+  f3     .    .    .    5    0    .    .    . 
+  f4     0    .    .    .    0    .    .    . 
+  f5     0    0    0    .    0    0    0    . 
+  f6     .    0    0    0    0    0    0    0 
+  f7     0    0    0    0    0    0    0    0 
+
+RASGOS POR IDENTIDAD (vertices, circularidad, relleno y solidez: con esto se ajustan los umbrales)
+  B: entrantes {'0': 432} | vertices {3: 36, 4: 324, 5: 72} | circ media 0.62 (min 0.57, max 0.66) | relleno mediana 0.59 (5%: 0.56, 95%: 0.61) | solidez mediana 0.95 (5%: 0.93, 95%: 0.97)
+  K: entrantes {'4': 216} | vertices {4: 22, 5: 24, 6: 44, 7: 22, 8: 56, 9: 2, 10: 44, 11: 1, 12: 1} | circ media 0.53 (min 0.50, max 0.56) | relleno mediana 0.76 (5%: 0.73, 95%: 0.77) | solidez mediana 0.80 (5%: 0.79, 95%: 0.81)
+  N: entrantes {'0': 443} | vertices {2: 11, 8: 432} | circ media 0.82 (min 0.17, max 0.86) | relleno mediana 0.79 (5%: 0.78, 95%: 0.81) | solidez mediana 0.98 (5%: 0.97, 95%: 0.98)
+  P: entrantes {'0': 1728, '1': 11} | vertices {4: 1728, 7: 11} | circ media 0.77 (min 0.29, max 0.82) | relleno mediana 0.94 (5%: 0.92, 95%: 0.96) | solidez mediana 0.97 (5%: 0.96, 95%: 0.98)
+  Q: entrantes {'0': 216} | vertices {5: 163, 6: 53} | circ media 0.77 (min 0.76, max 0.79) | relleno mediana 0.73 (5%: 0.72, 95%: 0.74) | solidez mediana 0.97 (5%: 0.96, 95%: 0.97)
+  R: entrantes {'3': 432} | vertices {6: 18, 8: 321, 9: 67, 10: 26} | circ media 0.52 (min 0.49, max 0.54) | relleno mediana 0.54 (5%: 0.53, 95%: 0.56) | solidez mediana 0.79 (5%: 0.78, 95%: 0.80)
+  b: entrantes {'0': 432, '1': 11} | vertices {4: 397, 5: 46} | circ media 0.61 (min 0.38, max 0.65) | relleno mediana 0.60 (5%: 0.59, 95%: 0.62) | solidez mediana 0.95 (5%: 0.95, 95%: 0.96)
+  k: entrantes {'4': 227, '0': 11, '1': 11} | vertices {4: 225, 5: 13, 8: 11} | circ media 0.60 (min 0.24, max 0.74) | relleno mediana 0.82 (5%: 0.62, 95%: 0.83) | solidez mediana 0.87 (5%: 0.86, 95%: 0.87)
+  n: entrantes {'0': 432} | vertices {8: 432} | circ media 0.85 (min 0.82, max 0.88) | relleno mediana 0.78 (5%: 0.77, 95%: 0.79) | solidez mediana 0.98 (5%: 0.98, 95%: 0.98)
+  p: entrantes {'0': 1728} | vertices {4: 1728} | circ media 0.79 (min 0.73, max 0.83) | relleno mediana 0.95 (5%: 0.93, 95%: 0.96) | solidez mediana 0.98 (5%: 0.97, 95%: 0.98)
+  q: entrantes {'0': 216} | vertices {5: 153, 6: 63} | circ media 0.78 (min 0.77, max 0.80) | relleno mediana 0.73 (5%: 0.72, 95%: 0.75) | solidez mediana 0.97 (5%: 0.97, 95%: 0.97)
+  r: entrantes {'3': 432} | vertices {6: 50, 7: 94, 8: 246, 9: 31, 10: 11} | circ media 0.59 (min 0.54, max 0.65) | relleno mediana 0.61 (5%: 0.57, 95%: 0.62) | solidez mediana 0.86 (5%: 0.82, 95%: 0.88)

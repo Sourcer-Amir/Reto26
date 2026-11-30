@@ -1,0 +1,470 @@
+[
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  procesar_frame_data.c -o build/glnxa64/procesar_frame_data.o",
+    "file": "procesar_frame_data.c",
+    "output": "build/glnxa64/procesar_frame_data.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  rt_nonfinite.c -o build/glnxa64/rt_nonfinite.o",
+    "file": "rt_nonfinite.c",
+    "output": "build/glnxa64/rt_nonfinite.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  procesar_frame_initialize.c -o build/glnxa64/procesar_frame_initialize.o",
+    "file": "procesar_frame_initialize.c",
+    "output": "build/glnxa64/procesar_frame_initialize.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  procesar_frame_terminate.c -o build/glnxa64/procesar_frame_terminate.o",
+    "file": "procesar_frame_terminate.c",
+    "output": "build/glnxa64/procesar_frame_terminate.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  procesar_frame.c -o build/glnxa64/procesar_frame.o",
+    "file": "procesar_frame.c",
+    "output": "build/glnxa64/procesar_frame.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  eye.c -o build/glnxa64/eye.o",
+    "file": "eye.c",
+    "output": "build/glnxa64/eye.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  homografia_verde.c -o build/glnxa64/homografia_verde.o",
+    "file": "homografia_verde.c",
+    "output": "build/glnxa64/homografia_verde.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  hsv_mascara.c -o build/glnxa64/hsv_mascara.o",
+    "file": "hsv_mascara.c",
+    "output": "build/glnxa64/hsv_mascara.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ixfun.c -o build/glnxa64/ixfun.o",
+    "file": "ixfun.c",
+    "output": "build/glnxa64/ixfun.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  findHelper.c -o build/glnxa64/findHelper.o",
+    "file": "findHelper.c",
+    "output": "build/glnxa64/findHelper.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  indexShapeCheck.c -o build/glnxa64/indexShapeCheck.o",
+    "file": "indexShapeCheck.c",
+    "output": "build/glnxa64/indexShapeCheck.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  warning.c -o build/glnxa64/warning.o",
+    "file": "warning.c",
+    "output": "build/glnxa64/warning.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  morf.c -o build/glnxa64/morf.o",
+    "file": "morf.c",
+    "output": "build/glnxa64/morf.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  bwlabel.c -o build/glnxa64/bwlabel.o",
+    "file": "bwlabel.c",
+    "output": "build/glnxa64/bwlabel.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  accumarray.c -o build/glnxa64/accumarray.o",
+    "file": "accumarray.c",
+    "output": "build/glnxa64/accumarray.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  any.c -o build/glnxa64/any.o",
+    "file": "any.c",
+    "output": "build/glnxa64/any.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  trazar_contorno.c -o build/glnxa64/trazar_contorno.o",
+    "file": "trazar_contorno.c",
+    "output": "build/glnxa64/trazar_contorno.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  all_in_integer_range.c -o build/glnxa64/all_in_integer_range.o",
+    "file": "all_in_integer_range.c",
+    "output": "build/glnxa64/all_in_integer_range.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sum.c -o build/glnxa64/sum.o",
+    "file": "sum.c",
+    "output": "build/glnxa64/sum.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sumMatrixIncludeNaN.c -o build/glnxa64/sumMatrixIncludeNaN.o",
+    "file": "sumMatrixIncludeNaN.c",
+    "output": "build/glnxa64/sumMatrixIncludeNaN.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_aprox_poligono.c -o build/glnxa64/ocv_aprox_poligono.o",
+    "file": "ocv_aprox_poligono.c",
+    "output": "build/glnxa64/ocv_aprox_poligono.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_area.c -o build/glnxa64/ocv_area.o",
+    "file": "ocv_area.c",
+    "output": "build/glnxa64/ocv_area.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_transformacion_perspectiva.c -o build/glnxa64/ocv_transformacion_perspectiva.o",
+    "file": "ocv_transformacion_perspectiva.c",
+    "output": "build/glnxa64/ocv_transformacion_perspectiva.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  esquinas_desde_homografia.c -o build/glnxa64/esquinas_desde_homografia.o",
+    "file": "esquinas_desde_homografia.c",
+    "output": "build/glnxa64/esquinas_desde_homografia.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  mldivide.c -o build/glnxa64/mldivide.o",
+    "file": "mldivide.c",
+    "output": "build/glnxa64/mldivide.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  pose_camara.c -o build/glnxa64/pose_camara.o",
+    "file": "pose_camara.c",
+    "output": "build/glnxa64/pose_camara.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  norm.c -o build/glnxa64/norm.o",
+    "file": "norm.c",
+    "output": "build/glnxa64/norm.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  svd.c -o build/glnxa64/svd.o",
+    "file": "svd.c",
+    "output": "build/glnxa64/svd.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xzlangeM.c -o build/glnxa64/xzlangeM.o",
+    "file": "xzlangeM.c",
+    "output": "build/glnxa64/xzlangeM.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xnrm2.c -o build/glnxa64/xnrm2.o",
+    "file": "xnrm2.c",
+    "output": "build/glnxa64/xnrm2.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xdotc.c -o build/glnxa64/xdotc.o",
+    "file": "xdotc.c",
+    "output": "build/glnxa64/xdotc.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  homografia_a_altura.c -o build/glnxa64/homografia_a_altura.o",
+    "file": "homografia_a_altura.c",
+    "output": "build/glnxa64/homografia_a_altura.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_warp_perspectiva.c -o build/glnxa64/ocv_warp_perspectiva.o",
+    "file": "ocv_warp_perspectiva.c",
+    "output": "build/glnxa64/ocv_warp_perspectiva.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  inv.c -o build/glnxa64/inv.o",
+    "file": "inv.c",
+    "output": "build/glnxa64/inv.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  assertCompatibleDims.c -o build/glnxa64/assertCompatibleDims.o",
+    "file": "assertCompatibleDims.c",
+    "output": "build/glnxa64/assertCompatibleDims.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  interp2.c -o build/glnxa64/interp2.o",
+    "file": "interp2.c",
+    "output": "build/glnxa64/interp2.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  centro_camara.c -o build/glnxa64/centro_camara.o",
+    "file": "centro_camara.c",
+    "output": "build/glnxa64/centro_camara.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  isequal.c -o build/glnxa64/isequal.o",
+    "file": "isequal.c",
+    "output": "build/glnxa64/isequal.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  abs.c -o build/glnxa64/abs.o",
+    "file": "abs.c",
+    "output": "build/glnxa64/abs.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  combineVectorElements.c -o build/glnxa64/combineVectorElements.o",
+    "file": "combineVectorElements.c",
+    "output": "build/glnxa64/combineVectorElements.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  analizar_piezas.c -o build/glnxa64/analizar_piezas.o",
+    "file": "analizar_piezas.c",
+    "output": "build/glnxa64/analizar_piezas.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  contornos_figuras.c -o build/glnxa64/contornos_figuras.o",
+    "file": "contornos_figuras.c",
+    "output": "build/glnxa64/contornos_figuras.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  separar_pegadas.c -o build/glnxa64/separar_pegadas.o",
+    "file": "separar_pegadas.c",
+    "output": "build/glnxa64/separar_pegadas.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  median.c -o build/glnxa64/median.o",
+    "file": "median.c",
+    "output": "build/glnxa64/median.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  quickselect.c -o build/glnxa64/quickselect.o",
+    "file": "quickselect.c",
+    "output": "build/glnxa64/quickselect.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  nombre_color.c -o build/glnxa64/nombre_color.o",
+    "file": "nombre_color.c",
+    "output": "build/glnxa64/nombre_color.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  rasgos_forma.c -o build/glnxa64/rasgos_forma.o",
+    "file": "rasgos_forma.c",
+    "output": "build/glnxa64/rasgos_forma.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sortLE.c -o build/glnxa64/sortLE.o",
+    "file": "sortLE.c",
+    "output": "build/glnxa64/sortLE.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_rect_minimo.c -o build/glnxa64/ocv_rect_minimo.o",
+    "file": "ocv_rect_minimo.c",
+    "output": "build/glnxa64/ocv_rect_minimo.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  mtimes.c -o build/glnxa64/mtimes.o",
+    "file": "mtimes.c",
+    "output": "build/glnxa64/mtimes.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_defectos.c -o build/glnxa64/ocv_defectos.o",
+    "file": "ocv_defectos.c",
+    "output": "build/glnxa64/ocv_defectos.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  colon.c -o build/glnxa64/colon.o",
+    "file": "colon.c",
+    "output": "build/glnxa64/colon.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  clasificar_forma.c -o build/glnxa64/clasificar_forma.o",
+    "file": "clasificar_forma.c",
+    "output": "build/glnxa64/clasificar_forma.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  ocv_centroide.c -o build/glnxa64/ocv_centroide.o",
+    "file": "ocv_centroide.c",
+    "output": "build/glnxa64/ocv_centroide.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  contar_esquinas.c -o build/glnxa64/contar_esquinas.o",
+    "file": "contar_esquinas.c",
+    "output": "build/glnxa64/contar_esquinas.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  interface/_coder_procesar_frame_api.c -o build/glnxa64/_coder_procesar_frame_api.o",
+    "file": "interface/_coder_procesar_frame_api.c",
+    "output": "build/glnxa64/_coder_procesar_frame_api.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  interface/_coder_procesar_frame_mex.c -o build/glnxa64/_coder_procesar_frame_mex.o",
+    "file": "interface/_coder_procesar_frame_mex.c",
+    "output": "build/glnxa64/_coder_procesar_frame_mex.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  eml_int_forloop_overflow_error.c -o build/glnxa64/eml_int_forloop_overflow_error.o",
+    "file": "eml_int_forloop_overflow_error.c",
+    "output": "build/glnxa64/eml_int_forloop_overflow_error.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  floor.c -o build/glnxa64/floor.o",
+    "file": "floor.c",
+    "output": "build/glnxa64/floor.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  useConstantDim.c -o build/glnxa64/useConstantDim.o",
+    "file": "useConstantDim.c",
+    "output": "build/glnxa64/useConstantDim.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  puntos_sin_distorsion.c -o build/glnxa64/puntos_sin_distorsion.o",
+    "file": "puntos_sin_distorsion.c",
+    "output": "build/glnxa64/puntos_sin_distorsion.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sqrt.c -o build/glnxa64/sqrt.o",
+    "file": "sqrt.c",
+    "output": "build/glnxa64/sqrt.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xscal.c -o build/glnxa64/xscal.o",
+    "file": "xscal.c",
+    "output": "build/glnxa64/xscal.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xaxpy.c -o build/glnxa64/xaxpy.o",
+    "file": "xaxpy.c",
+    "output": "build/glnxa64/xaxpy.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xrot.c -o build/glnxa64/xrot.o",
+    "file": "xrot.c",
+    "output": "build/glnxa64/xrot.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xswap.c -o build/glnxa64/xswap.o",
+    "file": "xswap.c",
+    "output": "build/glnxa64/xswap.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  xzlascl.c -o build/glnxa64/xzlascl.o",
+    "file": "xzlascl.c",
+    "output": "build/glnxa64/xzlascl.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  rellenar_huecos.c -o build/glnxa64/rellenar_huecos.o",
+    "file": "rellenar_huecos.c",
+    "output": "build/glnxa64/rellenar_huecos.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sortrows.c -o build/glnxa64/sortrows.o",
+    "file": "sortrows.c",
+    "output": "build/glnxa64/sortrows.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sort.c -o build/glnxa64/sort.o",
+    "file": "sort.c",
+    "output": "build/glnxa64/sort.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  sortIdx.c -o build/glnxa64/sortIdx.o",
+    "file": "sortIdx.c",
+    "output": "build/glnxa64/sortIdx.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  find.c -o build/glnxa64/find.o",
+    "file": "find.c",
+    "output": "build/glnxa64/find.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  eml_mtimes_helper.c -o build/glnxa64/eml_mtimes_helper.o",
+    "file": "eml_mtimes_helper.c",
+    "output": "build/glnxa64/eml_mtimes_helper.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  div.c -o build/glnxa64/div.o",
+    "file": "div.c",
+    "output": "build/glnxa64/div.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  unsafeSxfun.c -o build/glnxa64/unsafeSxfun.o",
+    "file": "unsafeSxfun.c",
+    "output": "build/glnxa64/unsafeSxfun.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  procesar_frame_emxutil.c -o build/glnxa64/procesar_frame_emxutil.o",
+    "file": "procesar_frame_emxutil.c",
+    "output": "build/glnxa64/procesar_frame_emxutil.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  interface/_coder_procesar_frame_info.c -o build/glnxa64/_coder_procesar_frame_info.o",
+    "file": "interface/_coder_procesar_frame_info.c",
+    "output": "build/glnxa64/_coder_procesar_frame_info.o"
+  },
+  {
+    "directory": "/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab/codegen/mex/procesar_frame",
+    "command": "/usr/bin/gcc -fexceptions -fPIC -fno-omit-frame-pointer -pthread -fwrapv -D_GNU_SOURCE -DMATLAB_MEX_FILE  -O2 -DNDEBUG -fno-predictive-commoning -std=c99 -I \".\" -I \"/home/sourcera/Desktop/sistemas_emb/reto/p4/matlab\" -I \"./interface\" -I \"/usr/local/MATLAB/R2026a/extern/include\" -I \".\" -DMODEL=procesar_frame_mex -msse2 -fno-predictive-commoning -Wno-stringop-overflow -Wno-maybe-uninitialized -c -fopenmp -DOMPLIBNAME=\"/usr/local/MATLAB/R2026a/sys/os/glnxa64/libiomp5.so\"  /usr/local/MATLAB/R2026a/extern/version/c_mexapi_version.c -o build/glnxa64/c_mexapi_version.o",
+    "file": "/usr/local/MATLAB/R2026a/extern/version/c_mexapi_version.c",
+    "output": "build/glnxa64/c_mexapi_version.o"
+  }
+]
